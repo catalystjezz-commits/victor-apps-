@@ -52,6 +52,14 @@
       "name": "Victor Pilot",
       "description": "The downloader. Coming soon.",
       "status": "pending"
+    },
+    {
+      "id": "victor-owner",
+      "name": "Victor Owner",
+      "description": "Restricted: needs a PIN to add. Coming soon.",
+      "status": "pending",
+      "restricted": true,
+      "uninstallKey": "VictorOwner"
     }
   ]
 }
