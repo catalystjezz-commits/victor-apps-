@@ -20,4 +20,4 @@ except VMC, which needs administrator rights to free system memory).
 **Uninstall** any app from Settings > Apps > Installed apps.
 
 **VMC** is based on [WinMemoryCleaner](https://github.com/IgorMundstein/WinMemoryCleaner) by Igor Mundstein and is free software
-under the GNU GPL v3.0. Its full source code and licence are attached to each release (VMC-1.3-source.zip, VMC-LICENSE-GPL-3.0.txt).
+under the GNU GPL v3.0. Its full source code and licence are attached to each release (VMC-1.4-source.zip, VMC-LICENSE-GPL-3.0.txt).
