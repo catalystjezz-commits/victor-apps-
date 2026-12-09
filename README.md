@@ -1,6 +1,6 @@
 # Victor apps
 
-Small Windows apps. Download **[VictorInstaller.exe](https://github.com/example-user/victor-apps/releases/latest/download/VictorInstaller.exe)**, run it, tick the apps you want and click **Install selected**.
+Small Windows apps. Download **[VictorInstaller.exe](https://github.com/catalystjezz-commits/victor-apps-/releases/latest/download/VictorInstaller.exe)**, run it, tick the apps you want and click **Install selected**.
 Each app is downloaded, checked against its SHA-256 below, and then installs itself for your Windows account (no admin needed,
 except VMC, which needs administrator rights to free system memory).
 
