@@ -30,16 +30,16 @@
       "id": "vmc",
       "name": "VMC - Victor Memory Cleaner",
       "description": "Frees up memory with one click or by itself. Based on WinMemoryCleaner by Igor Mundstein.",
-      "version": "1.3",
+      "version": "1.4",
       "status": "ready",
       "url": "https://github.com/catalystjezz-commits/victor-apps-/releases/download/apps-2026-12-08/VMC.exe",
       "file": "VMC.exe",
-      "size": 475136,
-      "sha256": "2F51E6E3408C36FC868C3DDF9CA02091162CF6F7202B4B04C41C1A5D0DCA693F",
+      "size": 482816,
+      "sha256": "054075F1E8A5AC51FF73F2D75613ACCC08D7FB0CCCEEB3762A11617FA12D5EB3",
       "needsDotnet10": false,
       "uninstallKey": "VMC",
       "license": "Free software, GPL-3.0.",
-      "sourceUrl": "https://github.com/catalystjezz-commits/victor-apps-/releases/download/apps-2026-12-08/VMC-1.3-source.zip"
+      "sourceUrl": "https://github.com/catalystjezz-commits/victor-apps-/releases/download/apps-2026-12-08/VMC-1.4-source.zip"
     },
     {
       "id": "victor-binge",
