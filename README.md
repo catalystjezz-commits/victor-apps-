@@ -1,19 +1,20 @@
 # Victor apps
 
 Small Windows apps. Download **[VictorInstaller.exe](https://github.com/catalystjezz-commits/victor-apps-/releases/latest/download/VictorInstaller.exe)**, run it, tick the apps you want and click **Install selected**.
-Each app is downloaded, checked against its SHA-256 below, and then installs itself for your Windows account (no admin needed,
+Each app is downloaded, checked against its SHA-256, and then installs itself for your Windows account (no admin needed,
 except VMC, which needs administrator rights to free system memory).
 
 | App | What it does | Status |
 |-----|--------------|--------|
-| Victor CCP | Cut, copy and paste files in File Explorer: fast, checked, and never loses a file. | Ready |
-| Victor Snip | Snip the screen with Ctrl+Shift+S, copy text with Ctrl+Shift+T, mark up, pin and keep a history. | Ready |
-| VMC - Victor Memory Cleaner | Frees up memory with one click or by itself. | Ready |
-| Victor Binge | | *Pending* |
-| Victor Pilot | The downloader. | *Pending* |
+| Victor CCP | Cut, copy and paste files in File Explorer: fast, checked, and never loses a file. | Ready (1.3.2) |
+| Victor Snip | Snip the screen with Ctrl+Shift+S, copy text with Ctrl+Shift+T, mark up, pin and keep a history. | Ready (1.4) |
+| Victor EveryFile | Find every file on your drives as you type. Rename, move, find duplicates, Properties. Dark or light. | Ready (1.0) |
+| VMC - Victor Memory Cleaner | Frees up memory with one click or by itself. | Ready (1.4) |
+| Victor Binge | Your movies and series on your drives as a streaming-style library: posters, subtitles, resume, and play on your phone. About 207 MB. | Ready (1.21) |
 
-**Needs:** Windows 10 or 11 (64-bit). Victor CCP and Victor Snip also need Microsoft's free
+**Needs:** Windows 10 or 11 (64-bit). Victor CCP, Victor Snip and Victor EveryFile also need Microsoft's free
 [.NET 10 Desktop Runtime](https://aka.ms/dotnet/10.0/windowsdesktop-runtime-win-x64.exe); the installer tells you if it's missing.
+Victor Binge brings everything it needs.
 
 **Windows may warn** ("Windows protected your PC") because the apps aren't code-signed. Click *More info* > *Run anyway* if you trust this page.
 
