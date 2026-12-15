@@ -8,11 +8,12 @@ except VMC, which needs administrator rights to free system memory).
 |-----|--------------|--------|
 | Victor CCP | Cut, copy and paste files in File Explorer: fast, checked, and never loses a file. | Ready (1.3.2) |
 | Victor Snip | Snip the screen with Ctrl+Shift+S, copy text with Ctrl+Shift+T, mark up, pin and keep a history. | Ready (1.4) |
-| Victor EveryFile | Find every file on your drives as you type. Rename, move, find duplicates, Properties. Dark or light. | Ready (1.0) |
+| Victor EveryFile | Find every file on your drives as you type. Rename, move, find duplicates, Properties. Dark or light. | Ready (1.0.1) |
+| V Process Marshal | Keeps your PC responsive: calms busy background apps by itself, flags apps that are not genuine, power profiles, Keep Awake and undo for everything. | Ready (1.0.1) |
 | VMC - Victor Memory Cleaner | Frees up memory with one click or by itself. | Ready (1.4) |
 | Victor Binge | Your movies and series on your drives as a streaming-style library: posters, subtitles, resume, and play on your phone. About 207 MB. | Ready (1.21) |
 
-**Needs:** Windows 10 or 11 (64-bit). Victor CCP, Victor Snip and Victor EveryFile also need Microsoft's free
+**Needs:** Windows 10 or 11 (64-bit). Victor CCP, Victor Snip, Victor EveryFile and V Process Marshal also need Microsoft's free
 [.NET 10 Desktop Runtime](https://aka.ms/dotnet/10.0/windowsdesktop-runtime-win-x64.exe); the installer tells you if it's missing.
 Victor Binge brings everything it needs.
 
